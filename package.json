@@ -45,7 +45,7 @@
     "fetch-mock": "12.6.0",
     "husky": "9.1.7",
     "nano-staged": "1.0.2",
-    "oxlint": "1.96.0",
+    "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "playwright": "1.65.2",
     "prettier": "3.10.2",
